@@ -13,6 +13,8 @@ Este documento reúne los ejercicios prácticos realizados durante el Sprint 5 d
 
 En esta sección se recogen los ejercicios prácticos de Big Query correspondientes al primer nivel de la formación en Data Analytics para la reducción de bytes.
 
+Comenzamos con uso de terminal con el siguiente comando: mongod --dbpath ~/data/db y con MongoDB Compass
+
 ### Ejercicio 1
 
 ### Ejercicio 2
